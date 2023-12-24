@@ -85,5 +85,6 @@
   "typescript.updateImportsOnFileMove.enabled": "always",
   "files.exclude": {
     "**/node_modules": true
-  }
+  },
+  "update.mode": "manual"
 }
