@@ -1,5 +1,5 @@
 [core]
-  editor = /usr/bin/vim
+  editor = /opt/homebrew/bin/vim
 	precomposeunicode = true
   quotepath = false
   excludesfile = ~/dotfiles/.gitignore
