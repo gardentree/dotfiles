@@ -32,17 +32,18 @@ precmd () {
     [[ -n "$vcs_info_msg_0_" ]] && psvar[1]="$vcs_info_msg_0_"
 }
 
-git-stamp() {
-  now=`date "+%Y%m%d%H%M%S"`
-
-  git tag $now
-  git push origin $now
-}
-
 # git-prompt
 source ${HOMEBREW_REPOSITORY}/etc/bash_completion.d/git-prompt.sh
 GIT_PS1_SHOWDIRTYSTATE=true
 GIT_PS1_SHOWUNTRACKEDFILES=true
 precmd () {
   RPROMPT="$(__git_ps1 '%s')"
+}
+
+# 最新コミットに日付タグを付ける
+git-stamp() {
+  now=`date "+%Y%m%d%H%M%S"`
+
+  git tag $now
+  git push origin $now
 }
