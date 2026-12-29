@@ -101,6 +101,15 @@
     "PKG_CONFIG_SYSROOT_DIR": "/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.1.sdk/usr/lib",
   },
   "apple-swift-format.path": ["/opt/homebrew/Cellar/swift-format/510.1.0/bin/swift-format"],
+  "godotTools.editorPath.godot4": "/opt/homebrew/bin/godot",
+  "[gdscript]": {
+    "editor.defaultFormatter": "geequlim.godot-tools",
+    "editor.tabSize": 4,
+  },
+  "godotTools.documentation.displayMinimap": false,
+  "files.associations": {
+    "*.gdruby": "gdscript",
+  },
   "[swift]": {
     "editor.defaultFormatter": "swiftlang.swift-vscode",
   },
