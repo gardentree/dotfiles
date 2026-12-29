@@ -130,6 +130,9 @@
     "editor.defaultFormatter": "swiftlang.swift-vscode",
   },
   "editor.editContext": false,
+  "markdown-pdf.breaks": true,
+  "markdown-pdf.convertOnSave": true,
+  "markdown-pdf.styles": ["style.css"],
   "chat.tools.terminal.autoApprove": {
     "mv": true,
     "pnpm": true,
