@@ -86,5 +86,20 @@
     "**/node_modules": true,
   },
   "update.mode": "manual",
+  "[rust]": {
+    "editor.defaultFormatter": "rust-lang.rust-analyzer",
+    "editor.tabSize": 4,
+  },
+  "[toml]": {
+    "editor.defaultFormatter": "tamasfe.even-better-toml",
+  },
+  "rust-analyzer.lens.implementations.enable": false,
+  "rust-analyzer.runnables.extraEnv": {
+    "RUST_BACKTRACE": "1",
+  },
+  "rust-analyzer.cargo.extraEnv": {
+    "PKG_CONFIG_SYSROOT_DIR": "/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.1.sdk/usr/lib",
+  },
+  "rust-analyzer.testExplorer": true,
   "workbench.activityBar.visible": false,
 }
