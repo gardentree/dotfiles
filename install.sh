@@ -7,3 +7,7 @@ for i in "${targets[@]}"
 do
   ln -s  ${workspace}/${i} ~/${i}
 done
+
+mkdir -p ~/.codex ~/.claude
+ln -s ${workspace}/agents/AGENTS.md ~/.codex/AGENTS.md
+ln -s ${workspace}/agents/AGENTS.md ~/.claude/CLAUDE.md
