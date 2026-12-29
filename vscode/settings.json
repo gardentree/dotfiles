@@ -146,4 +146,7 @@
   "rust-analyzer.testExplorer": true,
   "workbench.colorTheme": "Dark Modern",
   "chat.viewSessions.orientation": "stacked",
+  "chatgpt.composerEnterBehavior": "cmdIfMultiline",
+  "chatgpt.cliExecutable": "",
+  "chatgpt.reviewDelivery": "detached",
 }
