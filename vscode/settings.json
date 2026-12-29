@@ -5,7 +5,7 @@
   "editor.formatOnSave": true,
   "workbench.statusBar.feedback.visible": false,
   "workbench.colorCustomizations": {
-    "statusBar.background": "#000"
+    "statusBar.background": "#000",
   },
   "editor.autoClosingBrackets": "never",
   "editor.autoClosingQuotes": "never",
@@ -18,54 +18,53 @@
   "editor.tabSize": 2,
   "workbench.editor.openPositioning": "last",
   "workbench.list.openMode": "doubleClick",
-  "workbench.activityBar.visible": false,
   "editor.folding": false,
 
   "vim.normalModeKeyBindingsNonRecursive": [
     {
       "before": [";"],
-      "after": [":"]
+      "after": [":"],
     },
     {
       "before": [":"],
-      "after": [";"]
+      "after": [";"],
     },
     {
       "before": ["x"],
-      "after": ["\"", "_", "x"]
+      "after": ["\"", "_", "x"],
     },
     {
       "before": ["<Enter>"],
-      "commands": ["editor.action.insertLineAfter"]
-    }
+      "commands": ["editor.action.insertLineAfter"],
+    },
   ],
   "vim.visualModeKeyBindingsNonRecursive": [
     {
       "before": [";"],
-      "after": [":"]
+      "after": [":"],
     },
     {
       "before": [":"],
-      "after": [";"]
+      "after": [";"],
     },
     {
       "before": ["x"],
-      "after": ["\"", "_", "x"]
-    }
+      "after": ["\"", "_", "x"],
+    },
   ],
   "editor.minimap.maxColumn": 160,
   "prettier.configPath": "~/dotfiles/.prettierrc",
   "[javascript]": {
-    "editor.defaultFormatter": "esbenp.prettier-vscode"
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
   },
   "[typescript]": {
-    "editor.defaultFormatter": "esbenp.prettier-vscode"
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
   },
   "[jsonc]": {
-    "editor.defaultFormatter": "esbenp.prettier-vscode"
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
   },
   "[json]": {
-    "editor.defaultFormatter": "esbenp.prettier-vscode"
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
   },
   "typescript.format.enable": false,
   "typescript.format.insertSpaceAfterCommaDelimiter": false,
@@ -84,7 +83,8 @@
   "javascript.updateImportsOnFileMove.enabled": "always",
   "typescript.updateImportsOnFileMove.enabled": "always",
   "files.exclude": {
-    "**/node_modules": true
+    "**/node_modules": true,
   },
-  "update.mode": "manual"
+  "update.mode": "manual",
+  "workbench.activityBar.visible": false,
 }
